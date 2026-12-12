@@ -27,7 +27,7 @@ def run_web():
 Thread(target=run_web).start()
 
 # የቦትዎን ቶከን እዚህ ጋር ያስገቡ
-TOKEN = "8788982436:AAHU8wHwD2Xt2FMOI4RaaLp_icb6Q-iCx9Y"
+TOKEN = "8788982436:AAFO9ZQhCtDhue0a1l82VYcU6dkZspuVNeE"
 
 CHANNELS = ["@freeinternat10", "@Nur_Tunnel_free_ethiopian"]
 
